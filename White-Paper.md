@@ -131,7 +131,9 @@ Recipient: R
 
 ## Bank-to-Bank Case
 
+
 ![](https://user-images.githubusercontent.com/31549156/29986823-7d71bb38-8f3b-11e7-87c2-ff83b67c2681.png)
+
 
 * Cost of transaction: $$$$$
 * Operations: 1 
@@ -140,7 +142,10 @@ Recipient: R
 
 ## Bitcoin Case
 
+
+![](https://user-images.githubusercontent.com/31549156/29987002-715aa4f8-8f3c-11e7-97a6-0266593d91e8.png)
  
+
 
 * Cost of Operation: $$$ 
 * Operations: Sender 3 and Recipient 2. Total 5.
@@ -148,6 +153,10 @@ Recipient: R
 
 
 ## The Lions Case
+
+
+![](https://user-images.githubusercontent.com/31549156/29987026-8b703e0c-8f3c-11e7-83bd-c1192d030a31.png)
+
 
 
 * Cost of Operation: 0 
