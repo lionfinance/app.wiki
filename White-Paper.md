@@ -13,7 +13,7 @@ TLS token will provide a commission free solution for organizations and individu
 
 # Table of Contents
 
-1. Value Proposition
+
 
 2. Introduction
     1. Pre Bitcoin Era
