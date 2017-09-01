@@ -143,9 +143,7 @@ Recipient: R
 ## Bitcoin Case
 
 
-![](https://user-images.githubusercontent.com/31549156/29987002-715aa4f8-8f3c-11e7-97a6-0266593d91e8.png)
- 
-
+![bitcoin case 1](https://user-images.githubusercontent.com/31549156/29987462-bdb526f0-8f3e-11e7-848b-1073f9db4193.png)
 
 * Cost of Operation: $$$ 
 * Operations: Sender 3 and Recipient 2. Total 5.
