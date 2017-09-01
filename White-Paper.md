@@ -37,8 +37,8 @@ TLS token will provide a commission free solution for organizations and individu
     4. Challenges
 
 5. Operations
-    1.Implementation of Lightning Network
-    2.Challenges
+    1. Implementation of Lightning Network
+    2. Challenges
 
 6. TLS Token
     1. Token Functionality
