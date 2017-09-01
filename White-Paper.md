@@ -1,5 +1,7 @@
 # The Lions (TLS) - Blockchain based solution for enterprise and individual payments
 
+
+
 # Abstract
 
 International and local payments are a tedious process that have a high and unnecessary amount of intermediaries resulting in high commission fees. Both parts, payment sender and recipient, must resign a significant percentage of their money in order to carry out transactions. 
@@ -10,6 +12,8 @@ The Lions Platform will combine blockchain technology advantages such as transpa
 Backed by the benefits of a decentralized ledger, eradicating costs and interruptions of obsolete financial intermediaries, The Lions Platform will provide a zero risk global solution for digital payments with any fiat and cryptocurrency available in the market. A unique user experience interface and customer service, will bring the economic agility and flexibility given by this exciting technology without the technical knowledge needed nowadays.
 
 TLS token will provide a commission free solution for organizations and individuals. They will allow instant highly secured digital transactions with zero cryptocurrency operational know how required.
+
+
 
 # Table of Contents
 
@@ -45,6 +49,7 @@ TLS token will provide a commission free solution for organizations and individu
 7. Road Map
 
 8.0. Team
+
 
 
 # Value proposition
@@ -100,6 +105,7 @@ regarded as secure on bitcoin after confirmation of six blocks, or about one hou
 
 For organizations it is difficult to work entirely in bitcoin since it is not yet widely accepted in many countries and suppliers may be unwilling or unable to accept payments in cryptocurrencies. These factors make iminent the appearance of a solution that can provide instant and with zero cost fee transactions between global parties. 
 
+
 ## The Lightning Network Technology
 
 As Joseph Poon and Thaddeus Dryja stated on the Lightning Network Whitepaper, “The blockchain is a gossip protocol whereby all state modifications to the ledger are broadcast to all participants. It is through this gossip protocol that consensus of the state, everyone’s balances, is agreed upon.” If every transaction that occurs globally needs to be known by every node in the bitcoin network, that may create a significant drag on the ability of the network to encompass all global financial transactions.
@@ -115,6 +121,7 @@ It is preferable to only have the bare minimum of information on the blockchain.
 The Lightning Network it is one of the first implementations of a multi-party Smart Contract (programmable money) using bitcoin's built-in scripting and is leading technological development in multiparty financial computations with bitcoin.
 
 On the Lightning Network, payments don't need block confirmations, and are instant and atomic. Lightning can be used at retail point-of-sale terminals, with user device-to-device transactions, or anywhere instant payments are needed. New markets can be opened with the possibility of micropayments. Lightning enables one to send funds down to 0.00000001 bitcoin without custodial risk.
+
 
 
 # International Transactions Flow 
@@ -179,6 +186,7 @@ Example A. US based startup with employees in Argentina, Latin America.
 
 On a monthly basis, startups must pay to its Latin American employees. Either way if they make this operation using bitcoin technology or traditional international banks transfers, the process is tedious and problematic. If it’s the traditional scenario, the operations may take days and in many opportunities, due to this lack of speed, the operation generates distrust and conflict between parts. In addition to elevated costs, the process demands lots of paperwork, approval signatures and validation, making the process time consuming. In a bitcoin technology scenario, the recipient must be alert to exchange and transfer the payment from digital wallet to bank account and securely managing their private keys. Still, bitcoin is not yet widely accepted in many countries for everyday transactions, so additionally they need to exchange their BTC to their local currency.
 
+
 Example B.  Brazil based organization using Amazon Web Services on a monthly basis.
 
 As well as payroll we will give organization the possibility to make international payments and collections from good and services. The decentralized ledger and TLS will help us develop this zero fee, zero friction solution.
@@ -203,6 +211,7 @@ Comparative analysis between present alternatives in the ecosystem and The Lions
 ![](https://user-images.githubusercontent.com/31549156/29987254-b08ad41c-8f3d-11e7-8858-6238c30b1d86.png)
 
 
+
 # Operations
 
 
@@ -214,19 +223,21 @@ Comparative analysis between present alternatives in the ecosystem and The Lions
 For the success of the Platform we will have to deploy operations in various regions and countries with the objective to overcome local regulations and technical particularities. Local presence will allow us to establish trust and efficient relations with local partners. Understanding of domestic bureaucracy and difficulties will be fundamental to solve problems and provide optimal solutions for organizations and independent users.  
 
 
+
 # The Lions TLS Token - A token for a decentralized global payment solution
 
 As an organization that empowers itself on a decentralized technology, The Lions wants to give the possibility for anyone to become a supporter, leveraging the power of an Initial Coin Offering (ICO) and issue our own The Lion's token (TLS) alongside the Lion's Platform. 
 
 TLS  as a transactional token in the Platform will also be an investment for our supporters. The value of the token as a stake will be connected to the value of the platform. This decentralised mechanism will provide a financial reward to the backers that made possible the development of the platform.
 
-## Token Functionality
 
+## Token Functionality
 
 The Lions token (TLS) will be a token developed to enable decentralized international transactions. It will be an ERC20 token built on top of Ethereum Network.
 To use the web platform and Dapp both individuals and organizations will indirectly demand TLS to deliver outgoing transactions. On the other hand, users of The Lion Platform that receive incoming transactions will indirectly sell their tokens in order to obtain local currencies. Additionally, users with technical knowledge of cryptocurrency operations, will demand TLS in order to operate in the platform with benefits.
 
 TLS are not refundable, give no rights in the company and do not represent participation in the company. Any value received by company may be spent without conditions.
+
 
 ## ICO
 
@@ -240,6 +251,7 @@ TLS are not refundable, give no rights in the company and do not represent parti
 * Token Launch Time Frame
 * Inflation Policy
 
+
 ## Budget Allocation
 
 * Development: 50%
@@ -247,6 +259,7 @@ TLS are not refundable, give no rights in the company and do not represent parti
 * Marketing and community Development: 15%
 * Operations and Business Development: 10%
 * Legal: 5%
+
 
 ## Token Distribution:
 
@@ -262,8 +275,8 @@ TLS are not refundable, give no rights in the company and do not represent parti
 ![](https://user-images.githubusercontent.com/31549156/29987552-268ec50a-8f3f-11e7-9405-7e2d38ac48d1.png)
 
 
-# Team
 
+# Team
 
 Julio Alvarez
 
