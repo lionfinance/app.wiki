@@ -16,8 +16,8 @@ TLS token will provide a commission free solution for organizations and individu
 1. Value Proposition
 
 
-## 2.0. Introduction
-### 2.1. Pre Bitcoin Era
+2.0. Introduction
+2.1. Pre Bitcoin Era
 2.2. Bitcoin and digital wallet benefits
 2.3. The Bitcoin Blockchain Scalability Problem
 2.4. The Lightning Network Technology
