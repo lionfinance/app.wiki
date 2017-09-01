@@ -131,8 +131,7 @@ Recipient: R
 
 ## Bank-to-Bank Case
 
-https://user-images.githubusercontent.com/31549156/29986823-7d71bb38-8f3b-11e7-87c2-ff83b67c2681.png
-
+![](https://user-images.githubusercontent.com/31549156/29986823-7d71bb38-8f3b-11e7-87c2-ff83b67c2681.png)
 
 * Cost of transaction: $$$$$
 * Operations: 1 
