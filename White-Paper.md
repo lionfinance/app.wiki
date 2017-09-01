@@ -263,6 +263,7 @@ TLS are not refundable, give no rights in the company and do not represent parti
 
 # RoadMap
 
+![](https://user-images.githubusercontent.com/31549156/29987552-268ec50a-8f3f-11e7-9405-7e2d38ac48d1.png)
 
 
 # Team
