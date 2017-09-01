@@ -13,7 +13,7 @@ TLS token will provide a commission free solution for organizations and individu
 
 # Table of Contents
 
-
+1. Value Proposition
 
 2. Introduction
     1. Pre Bitcoin Era
@@ -21,12 +21,10 @@ TLS token will provide a commission free solution for organizations and individu
     3. The Bitcoin Blockchain Scalability Problem
     4. The Lightning Network Technology
 
-
 3. International transactions Flow
     1. Bank-to-Bank Case
     2. Bitcoin Case
     3. The Lions Case
-
 
 4. Use Cases
     1. Solution for Organizations
@@ -44,11 +42,10 @@ TLS token will provide a commission free solution for organizations and individu
     3. Budget Allocation
     4. Token Distribution
 
-
 7. Road Map
 
-
 8.0. Team
+
 
 # Value proposition
 
