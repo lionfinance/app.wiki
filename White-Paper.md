@@ -36,7 +36,7 @@ TLS token will provide a commission free solution for organizations and individu
     3. TLS Advantage Matrix
     4. Challenges
 
-5.Operations
+5. Operations
     1.Implementation of Lightning Network
     2.Challenges
 
@@ -48,7 +48,7 @@ TLS token will provide a commission free solution for organizations and individu
 
 7. Road Map
 
-8.0. Team
+8. Team
 
 
 
