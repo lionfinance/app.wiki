@@ -16,36 +16,36 @@ TLS token will provide a commission free solution for organizations and individu
 1. Value Proposition
 
 2. Introduction
-  1. Pre Bitcoin Era
-  2. Bitcoin and digital wallet benefits
-  3. The Bitcoin Blockchain Scalability Problem
-  4. The Lightning Network Technology
+    1. Pre Bitcoin Era
+    2. Bitcoin and digital wallet benefits
+    3. The Bitcoin Blockchain Scalability Problem
+    4. The Lightning Network Technology
 
 
-3.0. International transactions Flow
-3.1. Bank-to-Bank Case
-3.2. Bitcoin Case
-3.3. The Lions Case
+3. International transactions Flow
+    1. Bank-to-Bank Case
+    2. Bitcoin Case
+    3. The Lions Case
 
 
-4.0. Use Cases
-4.1. Solution for Organizations
-4.2. Solution for Individuals
-4.3. TLS Advantage Matrix
-4.4. Challenges
+4. Use Cases
+    1. Solution for Organizations
+    2. Solution for Individuals
+    3. TLS Advantage Matrix
+    4. Challenges
 
-5.0.Operations
-5.1.Implementation of Lightning Network
-5.2.Challenges
+5.Operations
+    1.Implementation of Lightning Network
+    2.Challenges
 
-6.0. TLS Token
-6.1. Token Functionality
-6.2. ICO
-6.3. Budget Allocation
-6.4. Token Distribution
+6. TLS Token
+    1. Token Functionality
+    2. ICO
+    3. Budget Allocation
+    4. Token Distribution
 
 
-7.0. Road Map
+7. Road Map
 
 
 8.0. Team
