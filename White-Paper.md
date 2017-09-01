@@ -206,6 +206,8 @@ They do not know how to operate with cryptocurrencies. Also, since it is a small
 Comparative analysis between present alternatives in the ecosystem and The Lions Platform for international payments.
 
 
+![](https://user-images.githubusercontent.com/31549156/29987254-b08ad41c-8f3d-11e7-8858-6238c30b1d86.png)
+
 
 # Operations
 
